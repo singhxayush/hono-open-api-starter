@@ -30,3 +30,5 @@ export default function createApp() {
 export function createTestApp<S extends Schema>(router: AppOpenAPI<S>) {
   return createApp().route("/", router);
 }
+
+
